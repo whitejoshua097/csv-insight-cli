@@ -1,0 +1,9 @@
+name,subject,score,passed
+Alice,Math,92,yes
+Bob,Math,67,yes
+Carla,Math,,no
+Diego,Science,88,yes
+Elena,Science,54,no
+Farid,Science,73,yes
+Grace,Math,81,yes
+Hank,Science,,no
